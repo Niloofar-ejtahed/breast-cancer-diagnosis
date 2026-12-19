@@ -379,7 +379,7 @@ If you use this project in academic research, please cite the original thesis:
 
 **Niloofar Ejtahed**
 
-- GitHub: https://github.com/USERNAME
+- GitHub: https://github.com/Niloofar-ejtahed
 - Research Area: Machine Learning, E-Health, Breast Cancer Diagnosis
 - Academic Institution: Islamic Azad University, Science and Research Branch
 - Academic Term: Fall 2026
