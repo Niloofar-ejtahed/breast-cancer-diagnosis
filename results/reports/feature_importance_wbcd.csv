@@ -1,0 +1,10 @@
+Feature,Importance
+uniformity_cell_size,0.33238426029930956
+uniformity_cell_shape,0.21263393763627075
+bare_nuclei,0.173204598599877
+normal_nucleoli,0.09927567391994781
+single_epithelial_cell_size,0.05880820296856561
+bland_chromatin,0.05082821749990198
+clump_thickness,0.04127305213334651
+marginal_adhesion,0.023928906691702313
+mitoses,0.007663150251078345
